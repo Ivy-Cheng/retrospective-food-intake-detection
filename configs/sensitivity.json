@@ -1,0 +1,50 @@
+{
+  "scenarios": [
+    {
+      "name": "dexcom",
+      "weights": [
+        0.3,
+        0.3,
+        0.4
+      ],
+      "active_code_trend_window_min": 15,
+      "manuscript_trend_window_min": 15,
+      "glucose_change_thresholds_mmol_l": [
+        "15/18",
+        "30/18",
+        "45/18"
+      ],
+      "trend_definition": "Dexcom G7; Table I"
+    },
+    {
+      "name": "equal_weights",
+      "weights": [
+        0.3333333333333333,
+        0.3333333333333333,
+        0.3333333333333333
+      ],
+      "manuscript_weights": [
+        "1/3",
+        "1/3",
+        "1/3"
+      ],
+      "weight_expression": "1.0 / 3.0"
+    },
+    {
+      "name": "signal_leaning",
+      "weights": [
+        0.35,
+        0.35,
+        0.3
+      ]
+    },
+    {
+      "name": "physiology_leaning",
+      "weights": [
+        0.25,
+        0.25,
+        0.5
+      ]
+    }
+  ]
+}
